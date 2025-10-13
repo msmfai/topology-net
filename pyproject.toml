@@ -1,0 +1,15 @@
+[project]
+name = "homologynet"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "h5py>=3.14.0",
+    "pandas>=2.3.3",
+    "pytorch-lightning>=2.5.5",
+    "rdkit>=2025.9.1",
+    "ripser",
+    "torch>=2.8.0",
+    "tqdm>=4.67.1",
+]

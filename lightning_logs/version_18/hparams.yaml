@@ -1,0 +1,6 @@
+d_model: 64
+dropout: 0.1
+lr: 0.001
+max_betti_dim: 10
+n_heads: 4
+n_layers: 3
